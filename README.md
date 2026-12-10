@@ -28,6 +28,6 @@
 [![MongoDB](https://img.shields.io/badge/-MongoDB-FCA121?style=flat&logo=mongodb&link=https://github.com/MuhammmadRizo)](https://github.com/MuhammmadRizo) 
 
 
-<img alt="gif" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/dino.gif?raw=true" style="margin-top: 30px; margin-bottom: 30px">
+<img alt="gif" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/dino.gif?raw=true" style="display: flex; margin-top: 30px; margin-bottom: 30px; text-align: center; justify-content: center;">
 
 ⭐️ From [@MuhammmadRizo](https://github.com/MuhammmadRizo)
