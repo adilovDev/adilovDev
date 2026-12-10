@@ -3,7 +3,7 @@
 ### I'm Muhammad Rizo a Full-Stack Developer from Uzbekistan.
 
 
-<img align="right" alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif?raw=true" width="420px" />
+<img align="right" alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Earth.gif?raw=true" width="420px" style="margin-bottom: 25px;" />
   
 ### <img alt="GIF" src="https://github.com/TheDudeThatCode/TheDudeThatCode/blob/master/Assets/Developer.gif?raw=true" width="25px"> Languages and Tools
 
