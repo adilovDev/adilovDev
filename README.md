@@ -17,6 +17,7 @@
 [![React](https://img.shields.io/badge/-React-31b9df?style=flat&logo=react&&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js&link=https://github.com/adilovDev)](https://github.com/adilovDev)
 [![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=Node.js&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
+[![Tailwind](https://img.shields.io/badge/Tailwind_CSS-00bcff?logo=tailwind-css&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev)
 [![Express.js](https://img.shields.io/badge/-Express.js-black?style=flat&logo=express&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![NestJs](https://img.shields.io/badge/-NestJS-E0234E?style=flat&logo=nestjs&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat&logo=TypeScript&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
