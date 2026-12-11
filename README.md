@@ -10,10 +10,10 @@
 
 <br />
 
-[![JavaScript](https://img.shields.io/badge/-JavaScript-black?style=flat&logo=javascript&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat&logo=html5&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![CSS3](https://img.shields.io/badge/CSS-1572B6?style=flat&logo=css&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Bootstrap](https://img.shields.io/badge/-Bootstrap-563D7C?style=flat&logo=bootstrap&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
+[![JavaScript](https://img.shields.io/badge/-JavaScript-333333?style=flat&logo=javascript&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![React](https://img.shields.io/badge/-React-31b9df?style=flat&logo=react&&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Next.js](https://img.shields.io/badge/-Next.js-black?style=flat&logo=next.js&link=https://github.com/adilovDev)](https://github.com/adilovDev)
 [![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat&logo=Node.js&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
