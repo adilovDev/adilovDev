@@ -25,7 +25,7 @@
 [![TelegramBot](https://img.shields.io/badge/-Telegram%20Bot-0088CC?style=flat&logo=telegram&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Unity](https://img.shields.io/badge/Unity-white?style=flat&logo=unity&logoColor=black&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![JSON](https://img.shields.io/badge/-JSON-02569B?style=flat&logo=json&link=https://github.com/adilovDev)](https://github.com/adilovDev)
-[![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
+[![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Swagger](https://img.shields.io/badge/-Swagger-23Clojure?style=flat&logo=swagger&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![MongoDB](https://img.shields.io/badge/-MongoDB-13aa52?style=flat&logo=mongodb&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![WebSocket](https://img.shields.io/badge/WebSocket-222222?style=flat&logo=socket.io&logoColor=white)](https://github.com/adilovDev)
