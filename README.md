@@ -25,6 +25,7 @@
 [![WordPress](https://img.shields.io/badge/-WordPress-blue?style=flat&logo=wordpress&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![TelegramBot](https://img.shields.io/badge/-Telegram%20Bot-0088CC?style=flat&logo=telegram&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Unity](https://img.shields.io/badge/Unity-white?style=flat&logo=unity&logoColor=black&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
+[![jQuery](https://img.shields.io/badge/-jQuery-0769AD?style=flat&logo=jQuery&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev)
 [![JSON](https://img.shields.io/badge/-JSON-02569B?style=flat&logo=json&link=https://github.com/adilovDev)](https://github.com/adilovDev)
 [![Git](https://img.shields.io/badge/-Git-F05032?style=flat&logo=git&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
 [![Swagger](https://img.shields.io/badge/-Swagger-23Clojure?style=flat&logo=swagger&logoColor=white&link=https://github.com/adilovDev)](https://github.com/adilovDev) 
